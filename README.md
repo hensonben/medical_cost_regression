@@ -41,9 +41,9 @@ A regression-based project predicting individual medical insurance charges using
 
 ### Results Summary
 
-Model: R^2 Score MAE RMSE
-Linear Regression: 0.784 4,181 5,796
-Random Forest Regressor: 0.865 2,556 4,579
+- Model: R^2 Score MAE RMSE
+- Linear Regression: 0.784 4,181 5,796
+- Random Forest Regressor: 0.865 2,556 4,579
 
 ### Interpretation
 
